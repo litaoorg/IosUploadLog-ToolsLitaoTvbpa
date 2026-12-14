@@ -1,0 +1,1 @@
+/Users/runner/work/ToolsLitaoTvbpa/ToolsLitaoTvbpa/ToolsLitaoTvbpa.xcodeproj: error: Provisioning profile "appstore-com.mystic.forest.adventure.sp-20261214011943882" doesn't include the com.apple.developer.applesignin entitlement. (in target 'ToolsLitaoTvbpa' from project 'ToolsLitaoTvbpa')
